@@ -1,0 +1,27 @@
+# Python / Backend
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.env.*
+ghostauditor.db
+alembic/versions/*
+
+# Node / Frontend
+node_modules/
+dist/
+.next/
+out/
+build/
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific
+lab html/
+implementation_plan.md

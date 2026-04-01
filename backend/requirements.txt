@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+pydantic[email]
+pydantic-settings
+sqlalchemy[asyncio]
+aiosqlite
+httpx
+python-dotenv
+dnspython
+anthropic>=0.25.0
+PyJWT
+passlib[bcrypt]
+python-multipart
+reportlab>=4.0.0
+google-generativeai
